@@ -1,0 +1,139 @@
+.product-listing {
+  background: #f5f2ee;
+  min-height: 100vh;
+  font-family: "Helvetica Neue", Helvetica, sans-serif;
+  color: #1a1a1a;
+}
+
+.product-listing__main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 36px 28px 64px;
+}
+
+.product-listing__header {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.product-listing__title {
+  font-size: 26px;
+  font-weight: 300;
+  letter-spacing: 3px;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.product-listing__count {
+  font-size: 12px;
+  color: #888;
+  letter-spacing: 1px;
+}
+
+/* Product Grid */
+.product-listing__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.product-listing__grid--compact {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+/* Section headers */
+.product-listing__section {
+  margin-bottom: 48px;
+}
+
+.product-listing__section-title {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #aaa;
+  margin: 0 0 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e0d9d0;
+}
+
+.product-listing__empty {
+  text-align: center;
+  color: #999;
+  font-size: 14px;
+  margin-top: 60px;
+  grid-column: 1 / -1;
+}
+
+/* Footer */
+.product-listing__footer {
+  border-top: 1px solid #e0d9d0;
+  padding: 20px 28px;
+  text-align: center;
+}
+
+.product-listing__footer-txt {
+  font-size: 11px;
+  color: #aaa;
+  letter-spacing: 1px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .product-listing__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .product-listing__grid--compact {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-listing__main {
+    padding: 24px 12px 48px;
+  }
+
+  .product-listing__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .product-listing__grid--compact {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .product-listing__title {
+    font-size: 20px;
+  }
+}
+
+/* Loading state */
+.product-listing__loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 80px 20px;
+  color: #999;
+  font-size: 13px;
+  gap: 16px;
+}
+
+.product-listing__spinner {
+  width: 32px;
+  height: 32px;
+  border: 2px solid #e0d9d0;
+  border-top-color: #7C5C4A;
+  border-radius: 50%;
+  animation: spin .7s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

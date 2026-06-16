@@ -1,0 +1,50 @@
+.filter-bar {
+  margin-bottom: 32px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.filter-bar::-webkit-scrollbar { display: none; }
+
+.filter-bar__chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: nowrap;
+  padding: 4px 2px;
+}
+
+.filter-bar__chip {
+  flex-shrink: 0;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  padding: 8px 20px;
+  border-radius: 24px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  font-family: inherit;
+  opacity: 0.55;
+  transition: opacity 0.2s, transform 0.2s, box-shadow 0.2s;
+  white-space: nowrap;
+}
+
+.filter-bar__chip:hover {
+  opacity: 0.8;
+}
+
+.filter-bar__chip--active {
+  opacity: 1;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.14);
+  transform: scale(1.04);
+}
+
+@media (max-width: 480px) {
+  .filter-bar {
+    margin-bottom: 20px;
+  }
+
+  .filter-bar__chip {
+    font-size: 10px;
+    padding: 7px 16px;
+  }
+}

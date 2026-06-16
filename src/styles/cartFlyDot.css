@@ -1,0 +1,31 @@
+/* Two-element arc trick: parent animates X with ease-in, child animates Y with ease-out.
+   Their combined motion traces a natural curved arc to the cart. */
+
+.cfd-x {
+  position: fixed;
+  width: 10px;
+  height: 10px;
+  margin-left: -5px;
+  margin-top: -5px;
+  pointer-events: none;
+  z-index: 9999;
+  animation: cfd-move-x 0.62s ease-in forwards;
+}
+
+.cfd-y {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #1a1a1a;
+  animation: cfd-move-y 0.62s ease-out forwards;
+}
+
+@keyframes cfd-move-x {
+  to { transform: translateX(var(--dx)); }
+}
+
+@keyframes cfd-move-y {
+  0%   { transform: translateY(0)          scale(1);   opacity: 1; }
+  60%  { transform: translateY(var(--dy))  scale(0.6); opacity: 0.9; }
+  100% { transform: translateY(var(--dy))  scale(0);   opacity: 0; }
+}

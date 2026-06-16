@@ -1,0 +1,258 @@
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.25s, box-shadow 0.25s;
+  cursor: pointer;
+  position: relative;
+}
+
+.product-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.13);
+}
+
+/* Tag */
+.product-card__tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 20px;
+}
+
+/* Image */
+.product-card__img-box {
+  position: relative;
+  padding-top: 120%;
+  overflow: hidden;
+  background: #eee9e3;
+}
+
+.product-card__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.product-card:hover .product-card__img {
+  transform: scale(1.04);
+}
+
+/* Compact card */
+.product-card--compact {
+  cursor: pointer;
+}
+
+.product-card--compact .product-card__img-box {
+  padding-top: 100%;
+}
+
+.product-card__compact-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  opacity: 0;
+  transition: background 0.2s, opacity 0.2s;
+}
+
+.product-card--compact:hover .product-card__compact-overlay {
+  background: rgba(0, 0, 0, 0.22);
+  opacity: 1;
+}
+
+.product-card__compact-body {
+  padding: 8px 10px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.product-card--compact .product-card__name {
+  font-size: 12px;
+  margin: 0;
+}
+
+.product-card--compact .product-card__price {
+  font-size: 12px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+/* Carousel dots */
+.product-card__dots {
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.product-card__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  pointer-events: all;
+  transition: background 0.2s, transform 0.2s;
+  flex-shrink: 0;
+}
+
+.product-card__dot--active {
+  background: #fff;
+  transform: scale(1.4);
+}
+
+/* Body */
+.product-card__body {
+  padding: 14px 14px 16px;
+}
+
+.product-card__collection {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #999;
+  margin: 0 0 3px;
+}
+
+.product-card__name {
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0 0 10px;
+  letter-spacing: 0.2px;
+}
+
+/* Swatches */
+.product-card__swatches {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.product-card__swatch {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(0, 0, 0, 0.18);
+  cursor: pointer;
+  transition: outline 0.15s;
+}
+
+/* Sizes */
+.product-card__sizes {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.product-card__size-btn {
+  font-size: 9px;
+  padding: 3px 7px;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  background: none;
+  cursor: pointer;
+  color: #555;
+  letter-spacing: 0.5px;
+  transition: all 0.15s;
+  font-family: inherit;
+}
+
+.product-card__size-btn:hover {
+  border-color: #aaa;
+}
+
+.product-card__size-btn--active {
+  background: #1a1a1a;
+  color: #fff;
+  border-color: #1a1a1a;
+}
+
+/* Footer */
+.product-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.product-card__price {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.product-card__add-btn {
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 7px 12px;
+  background: #1a1a1a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-family: inherit;
+}
+
+.product-card__add-btn:hover {
+  background: #333;
+}
+
+.product-card__add-btn--done {
+  background: #7c5c4a;
+}
+
+@media (max-width: 480px) {
+  .product-card__body {
+    padding: 10px 10px 12px;
+  }
+
+  .product-card__name {
+    font-size: 12px;
+  }
+
+  .product-card__add-btn {
+    font-size: 9px;
+    padding: 6px 9px;
+  }
+
+  .product-card__price {
+    font-size: 12px;
+  }
+}
+
+/* Image swap fade — triggered by key change on slide */
+@keyframes imgFadeIn {
+  from { opacity: 0.3; }
+  to   { opacity: 1; }
+}
+
+.product-card__img {
+  animation: imgFadeIn 0.3s ease;
+}

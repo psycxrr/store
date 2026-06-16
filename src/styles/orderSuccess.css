@@ -1,0 +1,131 @@
+.order-success {
+  background: #f5f2ee;
+  min-height: 100vh;
+  font-family: "Helvetica Neue", Helvetica, sans-serif;
+  color: #1a1a1a;
+}
+
+.order-success__body {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 60px 24px 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.order-success__icon {
+  width: 72px;
+  height: 72px;
+  background: #e8f5e9;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+  color: #2e7d32;
+}
+
+.order-success__icon svg {
+  width: 36px;
+  height: 36px;
+}
+
+.order-success__title {
+  font-size: 28px;
+  font-weight: 300;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0 0 12px;
+}
+
+.order-success__sub {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.7;
+  margin: 0 0 32px;
+}
+
+/* Order summary card */
+.order-success__card {
+  width: 100%;
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px 24px;
+  box-shadow: 0 1px 8px rgba(0,0,0,.06);
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.order-success__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #f5f2ee;
+}
+
+.order-success__row:last-child {
+  border-bottom: none;
+}
+
+.order-success__row--total {
+  margin-top: 4px;
+  padding-top: 14px;
+  border-top: 1.5px solid #1a1a1a;
+  border-bottom: none;
+}
+
+.order-success__label {
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #999;
+}
+
+.order-success__value {
+  font-size: 13px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.order-success__value--mono {
+  font-family: monospace;
+  font-size: 12px;
+  color: #7C5C4A;
+}
+
+.order-success__row--total .order-success__value {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.order-success__note {
+  font-size: 13px;
+  color: #7C5C4A;
+  background: #fdf3ec;
+  border: 1px solid #f0ddd0;
+  border-radius: 8px;
+  padding: 12px 18px;
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+.order-success__btn {
+  background: #1a1a1a;
+  color: #fff;
+  border: none;
+  padding: 14px 36px;
+  border-radius: 8px;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background .2s;
+}
+
+.order-success__btn:hover {
+  background: #333;
+}
